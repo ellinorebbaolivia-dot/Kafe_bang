@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catering & Hyr Lokal | Kafé Bang Södermalm</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Kafé<span>Bang.</span></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Hem</a></li>
+                    <li><a href="produkt-1.html" class="active">Catering & Event</a></li>
+                    <li><a href="produkt-2.html">Boka AW & Bord</a></li>
+                    <li><a href="nyhetsbrev.html">Nyhetsbrev</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="grid-2" style="margin-bottom: 4rem;">
+            <div class="content-block">
+                <h2>Skapa oförglömliga ögonblick med oss</h2>
+                <p>När du planerar ett event vill du att maten och miljön ska tala samma språk. På <strong>Kafé Bang</strong> brinner vi för att designa skräddarsydda matupplevelser som lämnar ett bestående intryck på dina gäster.</p>
+                <p>Oavsett om det vankas ett storslaget företagsevent, en intim födelsedagsfest eller ett kreativt lanseringsmingel kan du abonnera hela vår charmiga lokal mitt på Södermalm. Vi löser allt från innovativ plockmat till eleganta sittningar.</p>
+                <a href="#offert-form" class="btn">Begär skräddarsydd offert</a>
+            </div>
+            <div>
+                <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=600&q=80" alt="Eventmat på Kafé Bang" class="featured-image">
+            </div>
+        </div>
+
+        <h2 class="section-title" id="offert-form">Planera ditt event med Kafé Bang</h2>
+        
+        <div class="form-container">
+            <form action="thank-you.html" method="GET" data-analytics-form="catering_offert">
+                <div class="form-group">
+                    <label for="name">Kontaktperson / Namn *</label>
+                    <input type="text" id="name" name="name" class="form-control" required placeholder="Ditt namn">
+                </div>
+                
+                <div class="form-group">
+                    <label for="company">Företag / Organisation</label>
+                    <input type="text" id="company" name="company" class="form-control" placeholder="Företagsnamn (valfritt)">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-postadress *</label>
+                    <input type="email" id="email" name="email" class="form-control" required placeholder="namn@fretag.se">
+                </div>
+
+                <div class="form-group">
+                    <label for="event_type">Typ av tillställning</label>
+                    <select id="event_type" name="event_type" class="form-control">
+                        <option value="foretag">Företagsfest / Mingel</option>
+                        <option value="privat">Födelsedag / Privat fest</option>
+                        <option value="catering">Endast matleverans (Catering)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Berätta om dina visioner *</label>
+                    <textarea id="message" name="message" class="form-control" required placeholder="Skriv lite om datum, antal deltagare och vilken typ av mat ni gillar..."></textarea>
+                </div>
+
+                <input type="hidden" name="conversion_source" value="catering_page">
+                <button type="submit" class="btn" style="width: 100%;">Skicka offertförfrågan</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-block">
+                <h4>Kafé Bang</h4>
+                <p>Skånegatan 81<br>116 35 Stockholm</p>
+            </div>
+            <div class="footer-block">
+                <h4>Länkar</h4>
+                <ul>
+                    <li><a href="index.html">Hem</a></li>
+                    <li><a href="produkt-1.html">Catering & Event</a></li>
+                    <li><a href="produkt-2.html">Boka AW & Bord</a></li>
+                    <li><a href="nyhetsbrev.html">Nyhetsbrev</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                </ul>
+            </div>
+            <div class="footer-block">
+                <h4>Analystips</h4>
+                <p>Perfekt för att testa HubSpot-formulär eller spåra anpassade konverteringshändelser i GA4.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Kafé Bang - Kursdemo för Analys och effektmätning.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

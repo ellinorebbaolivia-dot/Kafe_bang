@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakta Kafé Bang | Södermalm</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Kafé<span>Bang.</span></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Hem</a></li>
+                    <li><a href="produkt-1.html">Catering & Event</a></li>
+                    <li><a href="produkt-2.html">Boka AW & Bord</a></li>
+                    <li><a href="nyhetsbrev.html">Nyhetsbrev</a></li>
+                    <li><a href="kontakt.html" class="active">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <h2 class="section-title">Hör av dig till oss</h2>
+
+        <div class="grid-2">
+            <div class="content-block" style="background: white; padding: 2rem; border-radius: 8px; border: 1px solid var(--border);">
+                <h2>Hitta till Skånegatan</h2>
+                <p>Vi älskar att surra! Titta förbi caféet eller skicka iväg ett digitalt brev.</p>
+                <p><strong>Plats:</strong> Skånegatan 81, Södermalm (Stockholm)</p>
+                <p><strong>Öppettider:</strong><br>
+                Mån - Tor: 08:00 - 21:00<br>
+                Fre: 08:00 - 23:00 (AW-kväll)<br>
+                Lör - Sön: 09:00 - 18:00</p>
+                <p><strong>E-post:</strong> hej@kafebang-demo.se</p>
+            </div>
+
+            <div class="form-container" style="margin: 0; width: 100%; max-width: 100%;">
+                <h3>Skriv ett direktmeddelande</h3>
+                <br>
+                <form action="thank-you.html" method="GET" data-analytics-form="general_contact">
+                    <div class="form-group">
+                        <label for="contact_name">Namn *</label>
+                        <input type="text" id="contact_name" name="contact_name" class="form-control" required placeholder="Ditt namn">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact_email">E-post *</label>
+                        <input type="email" id="contact_email" name="contact_email" class="form-control" required placeholder="namn@mail.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact_message">Meddelande *</label>
+                        <textarea id="contact_message" name="contact_message" class="form-control" required placeholder="Vad funderar du på?..."></textarea>
+                    </div>
+
+                    <input type="hidden" name="conversion_source" value="contact_page">
+                    <button type="submit" class="btn" style="width: 100%;">Skicka meddelande</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-block">
+                <h4>Kafé Bang</h4>
+                <p>Skånegatan 81<br>116 35 Stockholm</p>
+            </div>
+            <div class="footer-block">
+                <h4>Länkar</h4>
+                <ul>
+                    <li><a href="index.html">Hem</a></li>
+                    <li><a href="produkt-1.html">Catering & Event</a></li>
+                    <li><a href="produkt-2.html">Boka AW & Bord</a></li>
+                    <li><a href="nyhetsbrev.html">Nyhetsbrev</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                </ul>
+            </div>
+            <div class="footer-block">
+                <h4>Spårningstips</h4>
+                <p>Mät mikrokonverteringar som klick på telefonnummer eller e-postadresser via GA4 event tracking.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Kafé Bang - Kursdemo för Analys och effektmätning.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

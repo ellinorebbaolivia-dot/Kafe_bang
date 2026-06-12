@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Säkra bord för AW | Kafé Bang Södermalm</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Kafé<span>Bang.</span></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Hem</a></li>
+                    <li><a href="produkt-1.html">Catering & Event</a></li>
+                    <li><a href="produkt-2.html" class="active">Boka AW & Bord</a></li>
+                    <li><a href="nyhetsbrev.html">Nyhetsbrev</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="grid-2" style="margin-bottom: 4rem;">
+            <div>
+                <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=600&q=80" alt="Härlig stämning på Kafé Bang" class="featured-image">
+            </div>
+            <div class="content-block">
+                <h2>Södermalms skönaste kvällshäng</h2>
+                <p>När arbetsdagen går mot sitt slut skruvar vi ner belysningen och höjer musiken ett snäpp. Hos <strong>Kafé Bang</strong> hittar du en avslappnad oas perfekt för en AW med kollegorna eller en spontan kväll med dina favoritmänniskor.</p>
+                <p>Vi serverar ett kurerat utbud av hantverksdrycker och smakrika smårätter gjorda för att delas. Är ni ett större sällskap? Förboka ert bord nedan så ser vi till att er kväll börjar på absolut bästa sätt.</p>
+                <a href="#booking-form" class="btn">Gå till bordsbokning</a>
+            </div>
+        </div>
+
+        <h2 class="section-title" id="booking-form">Reservera ditt AW-bord</h2>
+        
+        <div class="form-container">
+            <form action="thank-you.html" method="GET" data-analytics-form="aw_bordsbokning">
+                <div class="form-group">
+                    <label for="book_name">Namn *</label>
+                    <input type="text" id="book_name" name="book_name" class="form-control" required placeholder="Ditt namn">
+                </div>
+
+                <div class="form-group">
+                    <label for="book_email">E-postadress *</label>
+                    <input type="email" id="book_email" name="book_email" class="form-control" required placeholder="namn@epost.se">
+                </div>
+
+                <div class="grid-2" style="gap: 1rem; margin-bottom: 0;">
+                    <div class="form-group">
+                        <label for="book_date">Datum *</label>
+                        <input type="date" id="book_date" name="book_date" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="book_size">Antal gäster *</label>
+                        <select id="book_size" name="book_size" class="form-control" required>
+                            <option value="2-4">2-4 personer</option>
+                            <option value="5-9">5-9 personer</option>
+                            <option value="10-15">10-15 personer</option>
+                            <option value="storre">Fler än 15 (Skriv i info)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="book_notes">Övrig information</label>
+                    <textarea id="book_notes" name="book_notes" class="form-control" placeholder="Allergier, önskemål om placering osv..."></textarea>
+                </div>
+
+                <input type="hidden" name="conversion_source" value="aw_booking_page">
+                <button type="submit" class="btn" style="width: 100%; background-color: var(--primary);">Bekräfta bokningsförfrågan</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-block">
+                <h4>Kafé Bang</h4>
+                <p>Skånegatan 81<br>116 35 Stockholm</p>
+            </div>
+            <div class="footer-block">
+                <h4>Länkar</h4>
+                <ul>
+                    <li><a href="index.html">Hem</a></li>
+                    <li><a href="produkt-1.html">Catering & Event</a></li>
+                    <li><a href="produkt-2.html">Boka AW & Bord</a></li>
+                    <li><a href="nyhetsbrev.html">Nyhetsbrev</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                </ul>
+            </div>
+            <div class="footer-block">
+                <h4>Konvertering</h4>
+                <p>Använd det här flödet för att testa Google Ads konverteringsspårning eller bygga roliga måltrattar.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Kafé Bang - Kursdemo för Analys och effektmätning.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

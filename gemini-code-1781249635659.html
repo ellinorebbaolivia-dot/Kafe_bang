@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gå med i Bang-klubben | Nyhetsbrev</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Kafé<span>Bang.</span></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Hem</a></li>
+                    <li><a href="produkt-1.html">Catering & Event</a></li>
+                    <li><a href="produkt-2.html">Boka AW & Bord</a></li>
+                    <li><a href="nyhetsbrev.html" class="active">Nyhetsbrev</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <h2 class="section-title">Håll dig uppdaterad</h2>
+        
+        <div class="grid-2" style="max-width: 900px; margin: 0 auto 3rem auto; background: white; padding: 2rem; border-radius: 8px; border: 1px solid var(--border);">
+            <div>
+                <img src="https://images.unsplash.com/photo-154118811-1e0d58224f24?auto=format&fit=crop&w=400&q=80" alt="Kaffe på Kafé Bang" class="featured-image" style="height: 100%; object-fit: cover;">
+            </div>
+            <div>
+                <p style="margin-bottom: 1.5rem; color: var(--text-dark); font-size: 1.05rem;">Genom att prenumerera på våra utskick får du ta del av det allra bästa från Kafé Bang:</p>
+                <ul style="margin-left: 1.5rem; margin-bottom: 1.5rem; color: var(--text-light);">
+                    <li>Inbjudningar till exklusiva provsmakningar</li>
+                    <li>Förtur till bordsbokningar under högsäsong</li>
+                    <li>Hemliga recept och baristatips</li>
+                </ul>
+                <p style="font-size: 0.9rem; color: var(--text-light);">Ett utmärkt verktyg för att utvärdera Mailchimps eller HubSpots e-postinsamlingsformulär under kursen.</p>
+            </div>
+        </div>
+
+        <div class="form-container">
+            <form action="thank-you.html" method="GET" data-analytics-form="newsletter_signup">
+                <div class="form-group">
+                    <label for="newsletter_email">E-postadress *</label>
+                    <input type="email" id="newsletter_email" name="newsletter_email" class="form-control" required placeholder="din.adress@mail.se">
+                </div>
+
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" required name="gdpr" value="accept" style="margin-right: 0.5rem;"> 
+                        Jag godkänner insamling av min e-postadress.
+                    </label>
+                </div>
+
+                <input type="hidden" name="conversion_source" value="newsletter_page">
+                <button type="submit" class="btn" style="width: 100%;">Gå med nu</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-block">
+                <h4>Kafé Bang</h4>
+                <p>Skånegatan 81<br>116 35 Stockholm</p>
+            </div>
+            <div class="footer-block">
+                <h4>Länkar</h4>
+                <ul>
+                    <li><a href="index.html">Hem</a></li>
+                    <li><a href="produkt-1.html">Catering & Event</a></li>
+                    <li><a href="produkt-2.html">Boka AW & Bord</a></li>
+                    <li><a href="nyhetsbrev.html">Nyhetsbrev</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                </ul>
+            </div>
+            <div class="footer-block">
+                <h4>Lead Generation</h4>
+                <p>Mät din konverteringsgrad (Conversion Rate) genom att spåra hur många landningssidosbesökare som fyller i detta formulär.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Kafé Bang - Kursdemo för Analys och effektmätning.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
